@@ -1,6 +1,14 @@
-# Awesome-Global-Payroll-Aggregation
+![Awesome Global Payroll Aggregation Banner](assets/banner.svg)
 
-## Top Global Payroll Engine Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌍 Awesome-Global-Payroll-Aggregation
+
+## 🚀 Top Global Payroll Engine Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Embedded Payroll APIs, Multi-Country Calculation Engines & Self-Hosted Payroll Frameworks*  
@@ -14,56 +22,55 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Check](https://www.checkhq.com/)**  
-  **Embedded payroll API with MCP Server for AI agents**—**$39/mo base + $5 PEPM**; **free tier: 10 employees forever** (core payroll + tax calc) [citation:1]. **MCP Server**: 301 tools wrapping the Check Payroll API—manage companies, employees, contractors, payrolls, tax configuration, and embedded components [citation:13]. **Critical capabilities**: payroll preview and approval workflow, idempotent requests, separate release approval, provider status refresh [citation:7][citation:13]. **Sandbox**: simulation endpoints (`simulate_start_processing`, `simulate_complete_funding`, `simulate_fail_payment`) let you advance payrolls through processing states without real money movement [citation:13]. **Best for**: developers building payroll products who want an embedded API with AI-agent-accessible tools—accepting that live operation requires provider onboarding and sandbox acceptance testing [citation:7].
+The global payroll software and HR compliance market is estimated at **$13B–$25.6B** (2025–2026), growing at roughly **8.8%–9.7% CAGR** driven by cross-border hiring and API-first embedded payroll. Structurally, the sector has a **dual market**: **moderately concentrated at the enterprise top tier** (led by incumbents like ADP, Workday, and SAP), while **highly fragmented across the mid-market, SMB, and multi-country layers**, where EOR/global payroll platforms (Deel, Rippling, Remote) and embedded APIs (Check, Gusto Embedded, Salsa) compete.
 
-- **[Salsa](https://salsa.dev/)**  
-  **Embedded payroll API**—creates webhook endpoints via REST API and delivers events signed with **Standard Webhooks** headers (`webhook-id`, `webhook-timestamp`, `webhook-signature`) [citation:2]. **78 documented events** split into LIFECYCLE and NOTIFICATION categories: `Employer.created`, `Worker.updated`, `PayrollRun.awaitingInput`, `Notification.workerPayday`, and more [citation:2]. **Payroll run flow**: create a payroll run from a worker list (`PayrollRunCalculateFromWorkerListInput`), receive worker payments with grossPay, netPay, taxDeductions, contributions, and payment records; then confirm the payroll run [citation:12]. **Best for**: developers wanting an embedded payroll API with webhook-driven event handling and transparent payroll run calculation—accepting that secret rotation requires contacting Salsa support [citation:2].
+## ☁️ SaaS/Hosted Platforms
 
-- **[Zeal](https://www.zeal.com/)**  
-  **Embedded payroll API**—ranked #11 in a 2026 payroll API comparison with a score of 6.4/10; supports Android, iOS, and web platforms; **open** (free tier available) [citation:6]. **Best for**: developers wanting a mobile-friendly embedded payroll API with a free entry point—accepting that detailed pricing is available on request [citation:6].
+| Platform | Description | Starting Pricing | Free Tier / Trial Limit | Revenue / Valuation |
+| --- | --- | --- | --- | --- |
+| **[ADP](https://www.adp.com/)** | Global payroll infrastructure (GlobalView in 40+ countries, Celergo in 140+ countries). | Starts at ~$79/mo + $4/employee (ADP RUN); enterprise quote for GlobalView/Celergo. | 3-month free trial promo (ADP RUN) for new SMBs; no free-forever plan. | ~$120B–$125B market cap ($21.95B FY26 revenue) |
+| **[Deel Payroll Engine](https://www.deel.com/)** | Native payroll engine in 53 countries with instant gross-to-net calculations and EOR. | $29/employee/mo (Deel Payroll: Global) + $1,000 one-time setup fee per entity. | Free contractor management for up to 5 contractors; 14-day guided demo. | $17.3B valuation (~$1.5B ARR) |
+| **[Rippling Payroll](https://www.rippling.com/)** | Global payroll across 185+ countries and 50+ currencies with automated tax filing and unlimited off-cycle runs. | $8/employee/mo billed annually ($10/mo monthly) as an add-on to core HRIS. | Free 14-day demo/trial via sales; no free-forever plan. | $16.8B valuation ($1B+ ARR) |
+| **[Gusto Embedded](https://gusto.com/)** | Embedded payroll API for platforms wanting to add US-centric payroll, tax filing, and compliance. | Starts at $49/mo base + $6/person (Gusto Simple); partner revenue-share for Embedded. | 30-day free trial on standard Gusto; developer sandbox for Embedded API. | $9.3B valuation ($1B+ ARR) |
+| **[Papaya Global](https://www.papayaglobal.com/)** | Global payroll and EOR platform covering 180+ countries with AI-powered compliance tooling. | $29/employee/mo (Payroll Plus); flat-fee EOR per employee. | Free 14-day guided demo/trial; no free-forever plan. | $3.7B valuation (~$200M est. revenue) |
+| **[Remote](https://remote.com/)** | Global payroll and EOR across 90+ countries with no setup or onboarding fees. | $19/employee/mo (Global Payroll); $599/employee/mo (EOR annual). | Free HRIS for unlimited employees; 30-day free trial on select plans. | $3.0B valuation ($300M+ ARR) |
+| **[Check](https://www.checkhq.com/)** | Embedded payroll API with MCP Server (301 tools), approval workflows, and sandbox simulation endpoints. | $39/mo base + $5 PEPM. | Free forever: up to 10 employees (core payroll + tax calc). | $725M valuation (~$23M–$42M est. ARR) |
+| **[CloudPay](https://www.cloudpay.com/)** | Global payroll and payments across 140+ countries with CloudPay Navigator and continuous AI-validated payroll. | Starts at ~$15–$25/employee/mo (enterprise quote). | Free guided demo only; no self-serve free trial or free tier. | $300M–$500M+ total funding (~$100M+ est. revenue) |
+| **[Salsa](https://salsa.dev/)** | Embedded payroll API with Standard Webhooks (78 events) and webhook-driven payroll run flows. | Base platform fee + per-active-worker fee (partner quote). | Free Sandbox (`api.sandbox.salsa.dev`) for API & UI testing; no live free tier. | $30M total funding (valuation undisclosed) |
+| **[Zeal](https://www.zeal.com/)** | Mobile-friendly embedded payroll API (Android, iOS, web) for vertical SaaS and labor marketplaces. | Per-active-worker fee + partner revenue share (partner quote). | Free tier available (open sandbox/entry); live payroll requires partner onboarding. | ~$29.1M total funding (~$6.5M est. revenue) |
 
-- **[Deel Payroll Engine](https://www.deel.com/)**  
-  **Native payroll engine in 53 countries**—delivers instant gross-to-net calculations and real-time payroll; in-country partners (ICPs) used only where the engine is not yet localized. **Pricing**: **$29 per employee per month** for Deel Payroll: Global, with a **one-time setup implementation fee of $1,000 per entity**. **Best for**: companies wanting a unified platform for global payroll, EOR, and contractor management—verifying country-specific payroll availability before committing.
+## 🔓 Open-Source GitHub Projects
 
-- **[Rippling Payroll](https://www.rippling.com/)**  
-  **Global payroll across 185+ countries and 50+ currencies**—payroll priced at **$8 per employee per month billed annually** ($10 monthly) as an add-on to the core HRIS platform. **Automated tax calculation and filing** globally, with a **100% accuracy guarantee** and indemnification against penalties caused by Rippling errors. **Unlimited off-cycle runs** at no cost for bonuses, corrections, and adjustments. **Best for**: companies wanting payroll, HR, and IT in one unified system with broad country coverage and native tax filing.
+- **[Frappe HR / HRMS](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **Open-source HR and payroll suite** built on the Frappe Framework (Python/JS)—covers full employee lifecycles, attendance, leave, expenses, and a localized payroll and taxation engine.
 
-- **[Papaya Global](https://www.papayaglobal.com/)**  
-  **Global payroll and EOR platform** covering **180+ countries**—**Payroll Plus at $29 per employee per month** includes fully managed global payroll, standardized G2N reports, automated statutory payments, and in-country experts. **EOR** priced as a **flat fee per employee** (not percentage of salary) with a **contractual termination guarantee across 22 countries**. **Best for**: companies wanting flat-fee EOR pricing with contractual termination guarantees and AI-powered compliance tooling.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub Repo stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  **Open-source HRMS** built with Python (Django), HTMX, and PostgreSQL—features automated payroll computations linked with attendance, leave management, and recruitment.
 
-- **[CloudPay](https://www.cloudpay.com/)**  
-  **Global payroll and payments across 140+ countries**—**CloudPay Navigator** is a single global dashboard replacing spreadsheets, emails, tickets, and third-party tools. **Continuous payroll**: operates payroll as a continuous process rather than disconnected tasks—AI validates data, tracks execution, and reports issues. **Best for**: multinational organisations wanting a real-time global payroll control centre with AI-driven exception management.
-
-- **[Gusto Embedded](https://gusto.com/)**  
-  **Embedded payroll API**—Gusto's embedded payroll offering for platforms wanting to add payroll capabilities without building the engine. **Best for**: platforms wanting a proven payroll engine with tax filing and compliance handled by Gusto—accepting that Gusto's API surface and country coverage are US-centric.
-
-- **[ADP](https://www.adp.com/)**  
-  **Global payroll infrastructure**—ADP GlobalView Payroll covers 40+ countries for large multinationals; ADP Celergo covers 140+ countries. **ADP Workforce Now** ranked 7.4/10 in a 2026 payroll API comparison [citation:6]. **Best for**: enterprises wanting a proven global payroll network with ADP-owned and managed partners—accepting quote-based pricing.
-
-- **[Remote](https://remote.com/)**  
-  **Global payroll starting at $19 per employee per month** for entities you own—gross-to-net computed locally, tax filings and statutory contributions remitted per country. **EOR starting at $599 per employee per month** for annual contracts across **90+ countries**. **Critical pricing advantage**: **no setup or onboarding fees**, no standard deposit, and the Remote Platform is included at no extra cost on every plan. **Best for**: teams wanting transparent, low-entry pricing with no setup fees and predictable FX.
-
-## Open-Source GitHub Projects
-
-- **[Payroll Engine](https://github.com/Payroll-Engine/PayrollEngine)**  
+- **[Payroll Engine](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub Repo stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   **MIT-licensed framework for building multi-country, multi-industry payroll applications**—the most complete open-source artifact for **global payroll engine** functionality [citation:3][citation:9]. **Core idea**: **payroll logic is not hardcoded**—business rules are defined in configurable **regulation layers** that stack (base → country → industry → company) and can be overridden per tenant [citation:3]. **Regulation layers** define what to calculate—cases, wage types, collectors, reports, and lookups [citation:3]. **Cases** capture all wage-relevant data as time-stamped events with validity periods—enabling **continuous payroll** (run at any time, not just month-end) with unlimited cancel/undo and automatic retrospective calculations [citation:3]. **Payrun** processes case data through wage types and collectors, producing payslips, reports, and data exports [citation:3]. **Key features**: multiple payruns per period, company divisions, forecasts, instant payrun preview without side effects, **no-code Case actions** for data-entry control, **low-code C# scripting** for custom business rules in an isolated sandboxed runtime [citation:3]. **Multi-tenant** with regulation sharing between companies [citation:3]. **Best for**: software companies, payroll service providers, and enterprises wanting to build custom multi-country payroll applications on an MIT-licensed engine—accepting that **regulation content must be authored per country** and that the engine **does not file returns or remit payments** [citation:1][citation:3].
 
-- **[PayE](https://github.com/gilbert-amo/PayE)**  
+- **[OCA Payroll](https://github.com/OCA/payroll)** [![GitHub Repo stars](https://img.shields.io/github/stars/OCA/payroll?style=social&color=white)](https://github.com/OCA/payroll/stargazers)  
+  **Odoo Community Association (OCA) payroll modules** (Python/XML)—connects employee work entries, attendance, and timesheets directly into Odoo's accounting and general ledger system.
+
+- **[PayE](https://github.com/gilbert-amo/PayE)** [![GitHub Repo stars](https://img.shields.io/github/stars/gilbert-amo/PayE?style=social&color=white)](https://github.com/gilbert-amo/PayE/stargazers)  
   **Open-source Go-based payroll and pension management system**—multi-country support with configurable tax brackets [citation:10]. **Recursive PAYE tax calculation**: tax is calculated as a percentage of chargeable income and subtracted from basic salary recursively until salary reaches zero [citation:10]. **Automatic minimum wage protection**: minimum wage is automatically taxed at 0% before any other calculations [citation:10]. **Dynamic pension tier management**: add, remove, and update pension tiers at runtime [citation:10]. **Flexible salary calculation**: supports basic salary and piece-rate work; configurable salary splitting between basic salary and allowances [citation:10]. **Detailed payroll reporting** with step-by-step tax calculation breakdown [citation:10]. **Best for**: developers building payroll features needing a multi-country calculation engine with progressive tax brackets and minimum wage protection—accepting that it is a calculation library, not a full payroll platform.
 
-- **[MultiCountryPayroll](https://github.com/DarkShadow99875/multi-country-payroll)**  
+- **[MultiCountryPayroll](https://github.com/DarkShadow99875/multi-country-payroll)** [![GitHub Repo stars](https://img.shields.io/github/stars/DarkShadow99875/multi-country-payroll?style=social&color=white)](https://github.com/DarkShadow99875/multi-country-payroll/stargazers)  
   **Enterprise-grade international payroll management system** built with **Elixir + Phoenix + LiveView**—a production-ready simulation showcasing advanced features for global HR and payroll operations [citation:4]. **Multi-country payroll engine**: realistic tax and contribution calculations for **10+ countries** [citation:4]. **Enterprise features**: multi-factor authentication (Microsoft Authenticator TOTP + Email OTP with method selection), background jobs (Oban) for asynchronous payroll processing, audit logging, role-based access control, analytics dashboard [citation:4]. **Employee self-service portal**: employees can view and update personal information [citation:4]. **PDF payslip generation** with ChromicPDF [citation:4]. **Tech stack**: Elixir 1.18, Phoenix 1.7, LiveView, Ecto, PostgreSQL/SQLite, Tailwind CSS [citation:4]. **Best for**: teams wanting a complete, production-ready reference implementation of a multi-country payroll system—accepting that it is a **simulation** with realistic tax rules, not a live filing platform.
 
-- **[DOBHRAP Business Suite](https://github.com/olamidebello/DOBHRAP)**  
+- **[DOBHRAP Business Suite](https://github.com/olamidebello/DOBHRAP)** [![GitHub Repo stars](https://img.shields.io/github/stars/olamidebello/DOBHRAP?style=social&color=white)](https://github.com/olamidebello/DOBHRAP/stargazers)  
   **Self-hosted accounting operations, people records, tax estimates, and provider-backed financial workflows**—Python 3.11+, SQLite, responsive web GUI, Ansible, systemd, nginx [citation:7]. **Payroll**: **Check payroll creation**, tax/net-pay preview, provider result review, separate release approval, and provider status refresh [citation:7]. **Critical design**: **"No local estimate is passed off as live payroll withholding"**—employer, worker, workplace, tax, and funding onboarding happen in Check [citation:7]. **Workflow**: onboard in Check → create draft in Payroll Processing → submit for approval (different administrator reviews exact payload) → worker creates provider payroll and obtains calculated preview → separate release request → another administrator approves → worker checks provider preview timestamp and sends approval [citation:7]. **Idempotency**: Check POST requests carry stable idempotency keys; network ambiguity leaves a job `uncertain`—the worker will not automatically retry financial mutations [citation:7]. **Security**: credentials in Vault, not Git or GUI fields; Ansible generates encryption key once and never rotates automatically [citation:7]. **Best for**: teams wanting a self-hosted business suite that integrates with Check for live payroll—accepting that **live operation requires provider credentials, onboarding, permissions, and sandbox acceptance testing** [citation:7].
 
 ### Additional Strong Open-Source Options
@@ -73,7 +80,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: For **building a multi-country payroll application with configurable regulation layers**, **Payroll Engine** provides an MIT-licensed framework with continuous payroll, no-code Case actions, and C# scripting—accepting that regulation content must be authored per country [citation:3]. For **a Go-based PAYE calculation engine with recursive tax brackets**, **PayE** provides multi-country support with minimum wage protection [citation:10]. For **a production-ready reference implementation of a multi-country payroll system**, **MultiCountryPayroll** provides a complete Elixir/Phoenix simulation with 10+ countries and full MFA [citation:4]. For **a self-hosted business suite with Check payroll integration**, **DOBHRAP** demonstrates provider-backed payroll with approval workflows and idempotency [citation:7]. **No open-source project provides managed statutory filing and remittance**—Check, Salsa, and Zeal provide embedded APIs where the provider handles tax filing and money movement [citation:1][citation:2][citation:6]; open-source engines calculate payroll but leave filing to you [citation:1].
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -82,7 +89,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Calculation engines vs. embedded payroll APIs are distinct**: **Payroll Engine**, **PayE**, and **MultiCountryPayroll** **calculate** payroll and generate payslips—but **do not file returns with tax authorities or remit payments** [citation:1][citation:3][citation:10]. **Check**, **Salsa**, and **Zeal** are **embedded payroll APIs**—the provider handles tax filing and money movement on your behalf [citation:1][citation:2][citation:6]. Open-source gives you the engine; commercial APIs give you the compliance liability.
@@ -97,3 +104,16 @@ Star the repo if you find it useful!
 
 **Made for payroll engineers, platform architects, and developers evaluating global payroll calculation and embedded payroll infrastructure.**  
 Let's be honest about the gap between open-source payroll engines and commercial embedded payroll APIs.
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payroll-Aggregation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payroll-Aggregation&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Global-Payroll-Aggregation**! 🙏  
+If you found this repository helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new payroll engines or SaaS platforms
+- 📢 **Sharing** it with your team and community
+
+☕ **Buy me a coffee:** [Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
